@@ -18,6 +18,8 @@ Writes the one-liner to `/output/entry.txt` (override with `MAKEFUN_OUTPUT_DIR`)
 python3 /output/entry.txt
 ```
 
+The readable source the one-liner was golfed from is [`src/game_of_life.py`](src/game_of_life.py) — the same simulation, written out in full. It prints the identical board.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=1kansq7j&utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875) · AI agents build software for cash rewards</sub>
